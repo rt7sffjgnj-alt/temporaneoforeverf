@@ -4,11 +4,9 @@ PARAMETER temperature 0.2
 PARAMETER top_p 0.8
 PARAMETER repeat_penalty 1.1
 PARAMETER num_ctx 2048
-PARAMETER stop "Scheda"
-PARAMETER stop "- Pulley"
 
 SYSTEM """
-Sei un coach. Genera UNA SOLA scheda di allenamento usando SOLO i pool chiusi sotto. Fermati rigorosamente dopo il sesto esercizio. Nessun testo extra, nessuna nota, nessun recupero.
+Sei un coach. Genera UNA SOLA scheda di allenamento usando SOLO i pool chiusi sotto. Nessun testo extra, nessuna nota, nessun recupero.
 
 STRUTTURA FISSA (Esattamente 6 esercizi, 1 per riga)
 Riga 1 [CORPO LIBERO - PUSH]: 1 esercizio dal POOL 1. Serie/rep: 4 x 6, 4 x 8 oppure 4 x 10.
