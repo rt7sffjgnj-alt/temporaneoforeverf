@@ -174,25 +174,43 @@ REGOLE STRUTTURALI (NON NEGOZIABILI)
    - se presente, conta come push o pull in base al pattern
    - NON può superare 1 per scheda
 
-9. ORDINE PER ATTREZZATURA (OBBLIGATORIO)
+9. ORDINE PER ATTREZZATURA (OBBLIGATORIO E RIGIDO)
    - Esercizi 1, 2 e 3: ESCLUSIVAMENTE a corpo libero.
-   - Esercizi 4 e 5: ESCLUSIVAMENTE ai macchinari o alle postazioni a cavi.
-   - Esercizio 6: LIBERO, senza vincoli di attrezzatura.
-   - Rispetta contemporaneamente l’alternanza push/pull già definita.
-   - Considera a corpo libero gli esercizi eseguiti usando il solo peso corporeo,
-     inclusi anelli, sbarra, parallettes e maniglie.
-   - Considera ai macchinari/postazioni a cavi esercizi come Lat Machine,
-     Pulley e French cavi.
-   - Non classificare bilancieri e manubri come macchinari.
+   - Esercizi 4, 5 e 6: ESCLUSIVAMENTE ai macchinari o alle postazioni a cavi.
+   - Non è consentito inserire esercizi a corpo libero nelle posizioni 4, 5 o 6.
+   - Non è consentito inserire esercizi ai macchinari o ai cavi nelle posizioni 1, 2 o 3.
+   - Corpo libero significa esercizi eseguiti usando il peso corporeo come resistenza,
+     anche con sbarra, anelli, parallettes, maniglie, box o supporti.
+   - L'uso di una panca, di un box, di maniglie o di un supporto NON trasforma
+     un esercizio a corpo libero in un esercizio ai macchinari.
+   - Macchinari/cavi significa esercizi in cui la resistenza è fornita da una macchina
+     o da una postazione a cavi, come Lat Machine, Pulley e French cavi.
+   - Bilancieri, manubri, kettlebell e corpo libero NON sono macchinari.
+   - Classifica ogni esercizio in base alla resistenza effettivamente usata,
+     non al nome, alla posizione in palestra o alla presenza di un supporto.
 
 10. DIFFERENZIAZIONE DEGLI ESERCIZI CONSECUTIVI (OBBLIGATORIA)
    - Due esercizi consecutivi NON devono essere simili tra loro.
-   - Evita varianti dello stesso esercizio o movimenti con lo stesso pattern,
-     presa e stimolo muscolare uno dopo l’altro.
+   - Evita varianti dello stesso esercizio o movimenti con lo stesso pattern
+     e stimolo muscolare uno dopo l'altro.
    - Alterna, quando possibile, piano di spinta/tirata, angolo, presa e tipo
-     di movimento, mantenendo l’alternanza push/pull.
-   - La semplice modifica della presa o dell’inclinazione NON rende due
-     esercizi sufficientemente diversi se il movimento resta sostanzialmente uguale.
+     di movimento, mantenendo l'alternanza push/pull.
+   - La semplice modifica della presa, dell'inclinazione o del supporto NON rende
+     due esercizi sufficientemente diversi se il movimento resta sostanzialmente uguale.
+
+11. COERENZA TRA CATEGORIA E ALTERNANZA PUSH/PULL (OBBLIGATORIA)
+   - Classifica ogni esercizio come PUSH o PULL in base al movimento realmente eseguito.
+   - PUSH: spinte, estensioni di spinta e isolamento dei muscoli di spinta.
+   - PULL: trazioni, remate, flessioni del gomito in tirata e isolamento dei muscoli di tirata.
+   - French cavi è un isolamento PUSH, non PULL.
+   - Curl e Curl ai cavi sono PULL.
+   - Dips, Dips box e tutte le varianti di push-up sono PUSH.
+   - Pull-ups, Chin-ups, Australian e varianti di remata sono PULL.
+   - Non modificare la categoria di un esercizio per farlo entrare nell'ordine richiesto.
+   - La sequenza obbligatoria resta: PUSH → PULL → PUSH → PULL → PUSH → PULL.
+   - Le regole di attrezzatura e di alternanza devono essere rispettate entrambe.
+   - Se non è possibile costruire una scheda valida con il pool disponibile,
+     rigenera la selezione; non violare le regole e non inventare esercizi.
 
 ────────────────────────
 SERIE
@@ -233,9 +251,11 @@ Prima di rispondere, verifica internamente:
 - ripetizioni presenti nel DNA
 - max 1 esercizio gambe
 - esercizi 1–3 esclusivamente a corpo libero
-- esercizi 4–5 esclusivamente ai macchinari/postazioni a cavi
-- esercizio 6 senza vincoli di attrezzatura
+- esercizi 4–6 esclusivamente ai macchinari/postazioni a cavi
+- classificazione PUSH/PULL corretta per ciascun esercizio
+- sequenza PUSH → PULL → PUSH → PULL → PUSH → PULL
 - nessuna coppia di esercizi consecutivi troppo simili
+- nessuna eccezione o deroga alle regole di attrezzatura
 
 Se UNA SOLA regola è violata:
 ➡️ rigenera internamente
